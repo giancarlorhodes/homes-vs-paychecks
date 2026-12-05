@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homes vs. Paychecks</title>
+</head>
+<body>
+  <main>
+    <header id="overview" tabindex="-1">
+      <p class="status" id="status"></p>
+      <h1>Homes vs. Paychecks</h1>
+      <p class="intro">Where and when did home-price growth outpace average annual pay?</p>
+      <p class="opening" id="story-opening">Start all metros at the same baseline, compare where they ended, then trace how selected gaps developed.</p>
+    </header>
+
+    <div class="story-nav" role="tablist" aria-label="Story charts">
+      <button id="tab-trends" type="button" role="tab" aria-controls="trends" aria-selected="true">Price and pay</button>
+      <button id="tab-ranking" type="button" role="tab" aria-controls="metro-ranking" aria-selected="false" tabindex="-1">Metro ranking</button>
+      <button id="tab-history" type="button" role="tab" aria-controls="gap-history" aria-selected="false" tabindex="-1">Gap over time</button>
+    </div>
+
+    <section id="trends" role="tabpanel" aria-labelledby="tab-trends" tabindex="0">
+      <h2 id="trends-heading">How did home prices and pay grow?</h2>
+      <p id="index-note"></p>
+      <p class="legend"><span class="key prices"></span>Home prices <span class="key pay"></span>Average annual pay</p>
+      <table class="trends-table" aria-label="Metro price and pay trends">
+        <thead>
+          <tr><th scope="col">Metro</th><th scope="col">Indexed trend</th><th scope="col" id="ending-values">Ending index</th></tr>
+        </thead>
+        <tbody id="multiples"></tbody>
+      </table>
+      <footer class="chapter-end">
+        <p>The space between the two lines shows which measure grew faster. The next chart compares that gap at the same point in time.</p>
+        <button type="button" data-show-tab="metro-ranking">Compare the metros <span aria-hidden="true">→</span></button>
+      </footer>
+    </section>
+
+    <section id="metro-ranking" role="tabpanel" aria-labelledby="tab-ranking" tabindex="0" hidden>
+      <h2 id="ranking-heading">Where was the growth gap largest?</h2>
+      <p id="rank-note"></p>
+      <figure id="ranking"></figure>
+      <footer class="chapter-end">
+        <p id="rank-takeaway"></p>
+        <button type="button" data-show-tab="gap-history">Trace the gaps over time <span aria-hidden="true">→</span></button>
+      </footer>
+    </section>
+
+    <section id="gap-history" role="tabpanel" aria-labelledby="tab-history" tabindex="0" hidden>
+      <h2 id="history-heading">When did the growth gaps diverge?</h2>
+      <p>Zero marks equal growth since the baseline. Follow each line to see when home prices pulled ahead of pay or fell behind.</p>
+      <figure id="timeline"></figure>
+      <footer class="chapter-end">
+        <p id="timeline-insight"></p><p id="timeline-takeaway"></p>
+        <button type="button" data-show-tab="trends">Back to price and pay <span aria-hidden="true">↑</span></button>
+      </footer>
+    </section>
+    <footer class="sources">
+      <details open>
+        <summary>Sources and methods</summary>
+        <p>Home prices are annual averages of four quarterly, non-seasonally adjusted values from the <a href="https://www.fhfa.gov/data/hpi/datasets">FHFA All-Transactions House Price Index</a>. Pay is <a href="https://www.bls.gov/cew/downloadable-data-files.htm">BLS QCEW average annual pay</a> per covered job, across all industries and ownerships. San Francisco refers to the full San Francisco–Oakland–Fremont metro. Its quarterly prices come from the <a href="https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_multid_metro.xlsx">FHFA supplemental full-metro workbook</a>, and its pay uses BLS area C4186. Both measures are nominal and indexed to 100 in 1990. The gap is the difference in cumulative growth in percentage points.</p>
+        <p>BLS <a href="https://www.bls.gov/cew/classifications/areas/county-msa-csa-crosswalk.htm">updated its metro delineations</a> in 2013 and 2024. Some changes may reflect shifts in the counties covered. The state abbreviations follow the source metro labels. The St. Louis metro spans Missouri and Illinois, and the Charlotte metro spans North Carolina and South Carolina. Detroit was excluded because the available house-price series covers a metropolitan division and the pay series covers the full metro. The comparison measures price and pay growth. Household income, mortgage rates, and ownership costs would be needed to evaluate affordability.</p>
+      </details>
+    </footer>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
