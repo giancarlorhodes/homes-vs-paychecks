@@ -5,12 +5,8 @@
     "trends": "Home prices and pay rose in all six metros",
     "ranking": "Denver had the largest price lead, while pay led in both Bay Area metros",
     "timeline": "Denver’s lead widened sharply from 2020 to 2022",
-    "timelineNote": "Denver’s price-over-pay gap rose from 209 to 339 percentage points between 2020 and 2022. The San Jose result depends on the starting year. Pay grew faster from 1990 to 2025, while home prices grew about 20 percentage points faster from 2000 to 2025.",
-    "comparisonMetro": "San Francisco, CA",
-    "highlight": {
-      "metro": "Denver, CO",
-      "year": 2022
-    }
+    "timelineNote": "Denver’s price-over-pay gap rose from 209 to 339 percentage points between 2020 and 2022. St. Louis finished with a smaller price lead of 48 percentage points. The San Jose result depends on the starting year. Pay grew faster from 1990 to 2025, while home prices grew about 20 percentage points faster from 2000 to 2025.",
+    "comparisonMetro": "St. Louis, MO-IL"
   },
   "rows": [
     [

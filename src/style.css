@@ -88,3 +88,28 @@ rect[tabindex]:focus-visible { stroke: #192e3c; stroke-width: 2; outline: none; 
 .sources summary { font-weight: 700; cursor: pointer; }
 .sources a { color: #075b77; }
 .sources p { max-width: 72ch; }
+
+#timeline { position: relative; }
+.gap-controls { font-size: .86rem; }
+.gap-target { cursor: crosshair; }
+.gap-target:focus-visible { outline: 2px solid #075b77; outline-offset: 2px; }
+.gap-cursor { pointer-events: none; }
+.gap-tooltip {
+  position: absolute;
+  z-index: 1;
+  max-width: 100%;
+  padding: .55rem .65rem;
+  border: 1px solid #c8d7dc;
+  border-radius: .35rem;
+  background: white;
+  color: #192e3c;
+  box-shadow: 0 3px 12px #192e3c20;
+  font-size: .78rem;
+  pointer-events: none;
+}
+.gap-tooltip div { display: flex; justify-content: space-between; gap: .7rem; }
+.gap-tooltip b { white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+.trend-cell { position: relative; }
+.trend-cell .gap-tooltip { width: max-content; }
+.trend-cell .gap-tooltip strong { display: block; margin-bottom: .18rem; }

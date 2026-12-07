@@ -24,6 +24,7 @@
       <h2 id="trends-heading">How did home prices and pay grow?</h2>
       <p id="index-note"></p>
       <p class="legend"><span class="key prices"></span>Home prices <span class="key pay"></span>Average annual pay</p>
+      <p id="trend-controls" class="gap-controls">Hover or tap a metro chart to compare its indexes for a year. Use the arrow keys when focused.</p>
       <table class="trends-table" aria-label="Metro price and pay trends">
         <thead>
           <tr><th scope="col">Metro</th><th scope="col">Indexed trend</th><th scope="col" id="ending-values">Ending index</th></tr>
@@ -49,8 +50,10 @@
     <section id="gap-history" role="tabpanel" aria-labelledby="tab-history" tabindex="0" hidden>
       <h2 id="history-heading">When did the growth gaps diverge?</h2>
       <p>Zero marks equal growth since the baseline. Follow each line to see when home prices pulled ahead of pay or fell behind.</p>
+      <p id="gap-controls" class="gap-controls">Hover or tap to compare a year. Use the arrow keys when the chart is focused.</p>
       <figure id="timeline"></figure>
       <footer class="chapter-end">
+        <p>I show Denver, San Jose, and St. Louis as high, low, and middle cases so each path is easy to follow.</p>
         <p id="timeline-insight"></p><p id="timeline-takeaway"></p>
         <button type="button" data-show-tab="trends">Back to price and pay <span aria-hidden="true">↑</span></button>
       </footer>

@@ -20,9 +20,9 @@ Point out the zero line. San Francisco also finished below zero, by about 66 poi
 
 ## 2:35–3:40 · Open Gap over time
 
-“The final ranking hides the path. In Denver, the gap went from about 209 points in 2020 to 339 in 2022, then eased to 324 by 2025. San Jose’s line sometimes crossed above zero. Pay had grown faster from 1990 to 2025. If I start in 2000 instead, prices grew about 20 percentage points faster through 2025. The starting year matters.”
+“The final ranking hides the path. In Denver, the gap went from about 209 points in 2020 to 339 in 2022, then eased to 324 by 2025. St. Louis ended with a much smaller price lead of about 48 points. San Jose’s line sometimes crossed above zero. Pay had grown faster from 1990 to 2025. If I start in 2000 instead, prices grew about 20 percentage points faster through 2025. The starting year matters.”
 
-Point at the highlighted 2022 value. Describe the pattern shown in the chart without attributing it to a cause.
+Hover over 2022 to show the three exact values. Describe the pattern shown in the chart without attributing it to a cause.
 
 ## 3:40–4:20 · Close with the takeaway and scope
 

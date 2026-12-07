@@ -30,7 +30,7 @@ The build is written to `dist/`. Open the preview URL in your browser.
 
 - **Price and pay** compares indexed growth over time using small multiples with shared scales.
 - **Metro ranking** uses sorted horizontal bars to compare growth gaps, in percentage points, at the same end year.
-- **Gap over time** follows Denver, San Jose, and San Francisco. The zero line marks equal cumulative growth.
+- **Gap over time** follows Denver, St. Louis, and San Jose. The zero line marks equal cumulative growth.
 
 Each tab shows one chart. Use the tab buttons or the links between chapters to follow the story. The price and pay tab presents up to six metro rows in a table with shared-scale trends and ending index values.
 
