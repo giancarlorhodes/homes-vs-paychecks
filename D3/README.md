@@ -1,6 +1,6 @@
 # Homes vs. Paychecks
 
-A DSA 5200 final project using D3 and Vite, based on the Module 11 weather exercise. The presentation version uses FHFA home prices and BLS QCEW pay for six U.S. metros from 1990 to 2025. See [Lightning video rehearsal](LIGHTNING-VIDEO.md) for a timed walkthrough.
+A DSA 5200 final project using D3 and Vite, based on the Module 11 weather exercise. The presentation version uses FHFA home prices and BLS QCEW pay for six U.S. metros from 1990 to 2025. See [Lightning video rehearsal](../documents/LIGHTNING-VIDEO.md) for a timed walkthrough.
 
 ## Run the project
 
@@ -64,6 +64,6 @@ The script averages four quarterly FHFA observations per metro-year, selects tot
 - [x] Choose a common base year and end year, rebase both series to 100, and export the verified metro-year data to JSON.
 - [x] Load the real data in Vite and spot-check the chart values against the prepared dataset.
 - [x] Write the story takeaway from the real results and annotate the charts where the evidence supports it.
-- [ ] Write the short project article covering sources, transformations, limitations, task/mark/channel choices, and any required AI citation.
+- [x] Write the short project article covering sources, transformations, limitations, task/mark/channel choices, and any required AI citation.
 - [ ] Record and submit the lightning video by December 7. Keep it to five minutes or less.
 - [ ] Verify the final output in the chosen submission format and submit the narrative, datasets, and article by December 11.

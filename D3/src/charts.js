@@ -92,7 +92,7 @@ export function drawCharts({ label, rows, story }) {
       .attr("stroke", color).attr("stroke-width", 2.6).attr("stroke-dasharray", dashPattern);
   }
 
-  document.querySelector("#ending-values").textContent = `${end} index`;
+  document.querySelector("#ending-values").textContent = `${end} readings`;
   // Allow only one inspector to remain visible, including when a touch user moves
   // between charts.
   let hideActiveInspector;
@@ -208,6 +208,10 @@ export function drawCharts({ label, rows, story }) {
       value.append("span").text(caption);
       value.append("strong").text(last ? d3.format(".1~f")(last[field]) : "—");
     }
+    const growthGap = values.append("span").attr("class", "ending-value");
+    growthGap.append("span").text("Growth gap");
+    growthGap.append("strong").text(last ? `${formatGap(last.gap)} pp` : "—");
+
     const { bounds, w, h } = canvas(panel.node(), 320, 144,
       { top: 10, right: 18, bottom: 22, left: 30 }, `${metro}: home prices and annual pay indexed to ${base}.`);
     const x = d3.scaleLinear([base, end], [0, w]);
