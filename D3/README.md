@@ -4,11 +4,11 @@ A DSA 5200 final project using D3 and Vite, based on the Module 11 weather exerc
 
 ## Run the project
 
-From Bash, go to the final project's D3 folder. This path is for Git Bash on Windows. In WSL, use /mnt/c instead of /c.
+Open Bash in the root of your cloned or unzipped project, where the D3, data, and documents folders are located.
 
 ```bash
-# Change to the D3 project folder. The quotes keep the spaces in the path together.
-cd "/c/MS UCM Data and AI/DSA 5200 Meongsu Lee/Final Term Project/D3"
+# Enter the app folder, which contains package.json.
+cd D3
 # Install the exact dependency versions in package-lock.json. This replaces any existing node_modules folder.
 npm ci
 # Start the Vite development server. Open the URL it prints to see changes as you edit.
