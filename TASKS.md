@@ -8,10 +8,11 @@ No active implementation task recorded.
 
 ## Suggested checks
 
-- [ ] Run `npm run build` from D3 and record the result.
 - [ ] Preview all three chapters on desktop and mobile widths. Verify keyboard navigation, chart labels and chapter links. Record any issues with reproduction steps.
 
 ## Completed
+
+- [x] Codex documented root commands in README.md and verified the production build.
 
 - [x] Codex configured the project sidebar and verified Claude Code and Codex tabs in VS Code. Workspace preferences are in .vscode/settings.json.
 - [x] Codex added AGENTS.md, CLAUDE.md and TASKS.md for shared instructions and handoffs.
@@ -19,4 +20,4 @@ No active implementation task recorded.
 
 ## Latest handoff
 
-Codex completed the workspace setup. Application code and data were unchanged. The data checks covered the generated JSON only. Build and browser checks remain unverified in this setup session.
+Codex verified that dev and preview returned HTTP 200 for the home page and chart dataset using existing dependencies. Browser checks remain open.
